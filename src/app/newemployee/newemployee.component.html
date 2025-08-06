@@ -1,0 +1,26 @@
+
+<p class="pt-2">Employees data from API</p>
+<table class="table">
+  <thead class="table-dark">
+    <tr>
+      <th scope="col">Id</th>
+      <th scope="col">employee_name</th>
+      <th scope="col">employee_salary</th>
+      <th scope="col">employee_age</th>
+      <th scope="col">profile_image</th>
+    </tr>
+</thead>
+    <tr *ngFor="let emp of Employee">
+        <td>{{emp.id}}</td>
+        <li>{{emp.employee_name}}</li>
+        <li>{{emp.employee_salary}}</li>
+        <li>{{emp.employee_age}}</li>
+    </tr>
+  <tbody> 
+  </tbody>
+</table>
+
+<!-- ************************************************************
+ -->
+
+ 

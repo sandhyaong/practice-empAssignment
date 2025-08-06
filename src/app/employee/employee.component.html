@@ -1,0 +1,32 @@
+
+Employees
+
+<table class="table">
+  <thead class="table-dark">
+    <tr>
+      <th scope="col">Employee Id</th>
+      <th scope="col">First Name</th>
+      <th scope="col">Last Name</th>
+      <th scope="col">Salary</th>
+      <th scope="col">DOB</th>
+      <th scope="col">Email</th>
+    </tr>
+  </thead>
+  <tbody>
+   
+    <tr appColor *ngFor="let em of empList">   
+      <td *ngFor="let em of em" >{{em}}</td>
+      <!-- Example******************************************************************* -->
+      <!-- <td>{{em.salary | currency}}</td> -->
+      <!-- <td>{{em.salary | currency: 'USD':'symbol':'1.2-2'}}</td> -->
+      <!-- <td>{{em.dob | date: 'MMM d, y'}}</td> -->
+      <!-- <td>{{em.dob | date: 'fullDate'}}</td> -->
+      <!-- <td>{{em.dob | date: 'mediumDate' | uppercase}}</td> -->
+      <!-- ********************************************************************** -->
+
+
+
+    </tr>
+  </tbody>
+</table>
+
